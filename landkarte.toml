@@ -1,0 +1,10 @@
+# Code-Landkarte von Rubus: fachliche Bereiche dieses Projekts.
+[[bereich]]
+name = "Nachweis-Rechnung"
+text = "Rechenkern des vereinfachten Nachweises zum sommerlichen Wärmeschutz nach DIN 4108-2."
+dateien = ["din4108.py"]
+
+[[bereich]]
+name = "Web-Oberfläche und Bericht"
+text = "Webanwendung für die Eingabe und der PDF-Projektreport zum Nachweis."
+dateien = ["main.py", "report.py"]
